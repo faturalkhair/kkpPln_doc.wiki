@@ -10,3 +10,9 @@ nahh, yang ketiga ini andalan ku, <b>Pak Aldi,</b> yang paling sibuk mondar mand
 beliau itu, IT Supoort.. Kagum ka sama beliau karena wawasannya tentang hardware & software luas sekali..
 ### inimo dulu, capekka (27/09) 15:02
 
+# Halo
+sekarang hari selasa, Kemarin senin tidak masukki magang karena sesuatu dan lain hal, alias ada yang lebih urgent <br>
+ke kampus ki ananaka <br>
+
+1 oktober
+upacara hari kesaktian pancasila
